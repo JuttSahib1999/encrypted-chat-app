@@ -1,0 +1,28 @@
+cryptography>=41.0.0
+
+# The cryptography library provides:
+# - AES-256 encryption (algorithms.AES)
+# - CBC mode for secure message encryption
+# - PKCS7 padding for block ciphers
+# - Cryptographic primitives and secure backends
+#
+# Installation:
+# pip install cryptography
+#
+# Or install all requirements:
+# pip install -r requirements.txt
+#
+# Python >= 3.7 required
+
+# Standard library (no installation needed):
+# - socket (TCP communication)
+# - threading (multi-client support)
+# - json (message protocol)
+# - base64 (encoding)
+# - hashlib (key derivation)
+# - logging (server logging)
+
+# For development/testing (optional):
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
